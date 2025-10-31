@@ -11,6 +11,7 @@
     "@radix-ui/react-avatar": "^1.1.10",
     "@radix-ui/react-label": "^2.1.7",
     "@radix-ui/react-select": "latest",
+    "@radix-ui/react-slot": "^1.2.3",
     "@radix-ui/react-tabs": "latest",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -29,13 +30,13 @@
   },
   "devDependencies": {
     "@graphql-codegen/cli": "6.0.1",
+    "@graphql-codegen/client-preset": "5.1.1",
     "@tailwindcss/postcss": "^4.1.9",
     "@types/node": "^22",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",
     "postcss": "^8.5",
     "tailwindcss": "^4.1.9",
-    "typescript": "^5",
-    "@graphql-codegen/client-preset": "5.1.1"
+    "typescript": "^5"
   }
 }
